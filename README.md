@@ -16,7 +16,7 @@ The full write-up is in the final report: [milestone_2_report.pdf](milestone_2_r
 ## Repository Structure
 
 ```
-Milestone2/
+nba-kalshi-prediction/
 ├── data/
 │   ├── raw/               # CSVs produced by notebooks 01 and 02
 │   └── processed/         # Modeling tables produced by notebook 03
@@ -37,7 +37,7 @@ The notebooks are numbered in the order they run. Each one reads the previous st
 | `02_kalshi_data.ipynb` | Pulls quarter start times and Kalshi market prices at each checkpoint | `data/raw/`, NBA stats API, Kalshi API | `data/raw/` |
 | `03_data_prep.ipynb` | Checks the raw data, builds home-minus-away features, assigns a chronological train/test split, and exports one table per checkpoint | `data/raw/` | `data/processed/`, figures 01–03 |
 | `04_supervised_section.ipynb` | Trains, tunes, and evaluates the supervised models, with significance tests, ablation, sensitivity, and failure analysis | `data/processed/` | figures 04–06 |
-| `05_unsupervised_section.ipynb` | Clusters games and compares Kalshi's performance across clusters | `data/processed/` (from GitHub) | figures 07–13 |
+| `05_unsupervised_section.ipynb` | Clusters games and compares Kalshi's performance across clusters | `data/processed/` | figures 07–13 |
 
 **You don't need to run notebooks 01 and 02.** The raw data they produce is already in `data/raw/`, and re-collecting it makes thousands of API requests and takes several hours. To reproduce the analysis, start at notebook 03.
 
@@ -48,8 +48,8 @@ Tested with Python 3.9.
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/brad-hof/Milestone2.git
-cd Milestone2
+git clone https://github.com/runrmc/nba-kalshi-prediction.git
+cd nba-kalshi-prediction
 ```
 
 **2. Create and activate a virtual environment**
